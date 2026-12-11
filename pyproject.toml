@@ -1,0 +1,15 @@
+[project]
+name = "abi-selector-extract"
+version = "0.1.0"
+description = "Extract function selectors and event topics from ABI JSON files."
+requires-python = ">=3.11"
+authors = [{ name = "Gavin Foster" }]
+
+[project.scripts]
+abiextract = "abiextract.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
